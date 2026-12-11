@@ -1,7 +1,7 @@
 {
   "dealership": "Discovery Honda",
-  "generated_at": "2026-12-09T18:05:12",
-  "vehicle_count": 159,
+  "generated_at": "2026-12-10T21:20:16",
+  "vehicle_count": 160,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,13 +13,19 @@
     },
     {
       "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/d12ca7ef25bd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
       "vin": "2HKRS4H21SH111452",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/e78e49ab926a.html",
       "condition": "used"
     },
     {
       "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
-      "vin": "2HKRS4H21SH111452",
+      "vin": "2HKRS4H22TH105807",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/c7f39c79d7de.html",
       "condition": "used"
     },
@@ -85,8 +91,26 @@
     },
     {
       "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/6e8ca93c9d27.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/4e68d78fa5ab.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
       "vin": "2HKRS4H21SH111452",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/5e109d52fa46.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/354f95916db1.html",
       "condition": "used"
     },
     {
@@ -104,7 +128,19 @@
     {
       "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
       "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/c5b5dbb95df2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/5066a4af7b2f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used SUVs & Cars for Saleat Discovery Honda in Duncan",
+      "vin": "2HKRS4H22TH105807",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/e1535afbd104.html",
       "condition": "used"
     },
     {
@@ -144,30 +180,42 @@
       "condition": "new"
     },
     {
+      "name": "New Honda for Saleat Discovery Honda in Duncan",
+      "vin": "5FNYG1H78TB504968",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/d4963726a808.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Honda for Saleat Discovery Honda in Duncan",
+      "vin": "5FNRL6H8XTB502158",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/37325159f8df.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Honda for Saleat Discovery Honda in Duncan",
+      "vin": "5FNRL6H8XTB502158",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/c18708d8b977.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Honda for Saleat Discovery Honda in Duncan",
+      "vin": "5FNRL6H8XTB502158",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/51949b5804ed.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Honda for Saleat Discovery Honda in Duncan",
+      "vin": "5FNYG1H78TB504968",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/07f68b98906b.html",
+      "condition": "new"
+    },
+    {
       "name": "2009 Ford Edge Sport",
       "vin": "2FMDK40C29BA70944",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/4eaa55106608.html",
       "year": 2009,
       "make": "Ford",
       "model": "Edge",
-      "condition": "used"
-    },
-    {
-      "name": "2010 Honda Odyssey",
-      "vin": "5FNRL3H60AB506410",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/354f95916db1.html",
-      "year": 2010,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "used"
-    },
-    {
-      "name": "2012 Audi Q5 3.2L Premium",
-      "vin": "WA1LKCFP2CA049562",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/d12ca7ef25bd.html",
-      "year": 2012,
-      "make": "Audi",
-      "model": "Q5",
       "condition": "used"
     },
     {
@@ -216,15 +264,6 @@
       "condition": "used"
     },
     {
-      "name": "2016 Honda HR-V EX-L",
-      "vin": "3CZRU6H73GM100739",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/6e8ca93c9d27.html",
-      "year": 2016,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "used"
-    },
-    {
       "name": "2017 Honda Odyssey SE",
       "vin": "5FNRL5H37HB501684",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/8a696da5f24c.html",
@@ -252,12 +291,12 @@
       "condition": "used"
     },
     {
-      "name": "2018 Volkswagen Golf R",
-      "vin": "WVWVF7AU2JW251485",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/e1535afbd104.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Golf R",
+      "name": "2019 Acura RDX Platinum Elite",
+      "vin": "5J8TC2H95KL803845",
+      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/9e32d6348473.html",
+      "year": 2019,
+      "make": "Acura",
+      "model": "RDX",
       "condition": "used"
     },
     {
@@ -315,15 +354,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Toyota 4Runner",
-      "vin": "JTERU5JR2M5938253",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/c5b5dbb95df2.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "used"
-    },
-    {
       "name": "2022 Honda Civic Sedan Sport",
       "vin": "2HGFE2F5XNH113887",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/977d0a19d3ac.html",
@@ -357,15 +387,6 @@
       "year": 2023,
       "make": "Honda",
       "model": "Civic",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Honda HR-V LX",
-      "vin": "3CZRZ2H38PM108892",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/used/4e68d78fa5ab.html",
-      "year": 2023,
-      "make": "Honda",
-      "model": "HR-V",
       "condition": "used"
     },
     {
@@ -927,15 +948,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Honda Odyssey Sport-L",
-      "vin": "5FNRL6H7XTB501602",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/d4963726a808.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "new"
-    },
-    {
       "name": "2026 Honda Odyssey Touring",
       "vin": "5FNRL6H83TB503667",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/22d43ea177a5.html",
@@ -960,33 +972,6 @@
       "year": 2026,
       "make": "Honda",
       "model": "Odyssey",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H89TB508828",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/37325159f8df.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H82TB509125",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/c18708d8b977.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Honda Pilot TOURING",
-      "vin": "5FNYG1H77TB502774",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/51949b5804ed.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Pilot",
       "condition": "new"
     },
     {
@@ -1047,15 +1032,6 @@
       "name": "2026 Honda Ridgeline Black Edition",
       "vin": "5FPYK3F87TB501024",
       "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/4c2af3f9826e.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Ridgeline",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Honda Ridgeline Trailsport",
-      "vin": "5FPYK3F65TB502834",
-      "url": "https://willyml1979-dotcom.github.io/discovery-honda-mirror/new/07f68b98906b.html",
       "year": 2026,
       "make": "Honda",
       "model": "Ridgeline",
